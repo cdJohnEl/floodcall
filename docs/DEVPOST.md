@@ -6,6 +6,10 @@
 
 **Track:** Healthcare & Environmental
 
+**Try it:** https://floodcall.vercel.app
+
+**Code:** https://github.com/cdJohnEl/floodcall
+
 ## Inspiration
 
 In 2022, floods in Nigeria killed more than 600 people and displaced about 1.3 million, according to the federal government ([Leadership](https://leadership.ng/2022-flood-603-dead-1-3m-displaced-across-nigeria-federal-govt/)). The 2026 Annual Flood Outlook put 14,118 communities in 266 local government areas at high risk ([ThisDay](https://www.thisdaylive.com/2026/04/16/fg-unveils-2026-outlook-14000-communities-across-266-lgas-in-33-states-face-high-flood-risk/)).

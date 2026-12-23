@@ -1,5 +1,7 @@
 # FloodCall
 
+**Live demo: https://floodcall.vercel.app**
+
 Flood warnings exist. FloodCall makes sure they reach the family by the river, in their language, with a plan, in time.
 
 FloodCall phones riverside households before a flood, tells each one what to do in Hausa, Yoruba, Igbo, Pidgin or English, and shows officials who got the warning and who still needs help leaving. Built for GenHacks 2026, Healthcare & Environmental track.
@@ -25,16 +27,9 @@ Open http://localhost:3000, press **Play 2022**, and answer the phone when it ri
 
 The map background needs internet. Everything else in the replay ships with the code.
 
-## Put it online
+## Deploy
 
-1. Create an empty public GitHub repo, then from this folder:
-   ```bash
-   git init && git add . && git commit -m "FloodCall"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-NAME/floodcall.git
-   git push -u origin main
-   ```
-2. On vercel.com choose **Add New > Project**, pick the repo and press **Deploy**. No settings are needed.
+Vercel deploys every push to `main`. To host your own copy, import the repo on vercel.com and press **Deploy**. No settings are needed.
 
 ## Optional extras
 
