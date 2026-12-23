@@ -1,0 +1,37 @@
+[
+ {
+  "key": "loko-1:warning",
+  "text": "Sannu iyalin Sani. Wannan FloodCall ne. Ku saurara da kyau. Ruwan kogi yana ƙaruwa, kuma ambaliya tana iya zuwa Loko. Ku fara fitar da yara, tare da tsofaffin gidanku. Ku ɗauki magunguna, takardu da ruwan sha. Sannan ku fitar da awakinku, idan akwai lokaci. Daga gidanku, ku nufi arewa maso gabas, kusan kilomita ɗaya. Ku isa tudun da ke arewa da Loko kafin ƙarfe shida na yammacin gobe. Kada ku bi ta cikin ruwa mai gudu. Danna ɗaya idan kun ji wannan saƙo. Danna biyu idan kuna buƙatar taimako don ku tashi.",
+  "lang": "mms",
+  "voice": "hau",
+  "out": "loko-1-warning"
+ },
+ {
+  "key": "lokoja-1:warning",
+  "text": "Ẹ ǹlẹ́ o, ìdílé Adebayo. FloodCall ló ń pè yín. Ẹ jọ̀wọ́, ẹ fetí sílẹ̀. Omi odò ń kún, ó sì lè ya wọ Lokoja. Ẹ kọ́kọ́ kó àwọn ọmọdé àti àgbàlagbà ilé yín kúrò. Ẹ mú oògùn, ìwé pàtàkì àti omi mímu. Láti ilé yín, ẹ lọ sí àríwá ìwọ̀-oòrùn, ó tó bíi kìlómítà kan. Ẹ dé ibi gíga tó wà ní ìwọ̀-oòrùn Lokoja kí aago mẹ́fà ìrọ̀lẹ́ ọ̀la tó lù. Ẹ má ṣe rìn gba inú omi tó ń ṣàn. Ẹ tẹ ení bí ẹ bá ti gbọ́ ìkìlọ̀ yìí. Ẹ tẹ èjì bí ẹ bá nílò ìrànlọ́wọ́ láti kúrò.",
+  "lang": "mms",
+  "voice": "yor",
+  "out": "lokoja-1-warning"
+ },
+ {
+  "key": "atani-1:warning",
+  "text": "Ndewo ezinụlọ Okeke. Nke a bụ FloodCall. Biko geenụ ntị. Mmiri osimiri na-arị elu, o nwekwara ike ide Atani. Buru ụzọ kpọpụ ụmụaka. Werenụ ọgwụ, akwụkwọ dị mkpa na mmiri ọṅụṅụ. E mesịa, buru ọkụkọ unu ma ọ bụrụ na oge dị. Site n'ụlọ unu, gaanụ n'akụkụ ugwu ọwụwa anyanwụ, ihe dị ka kilomita anọ. Ruonụ ebe dị elu dị na ugwu ọwụwa anyanwụ Atani tupu elekere isii nke mgbede echi. Ọ bụrụ na unu ga-eji ụgbọ mmiri unu, pụọnụ tupu mmiri amalite ịsọ ike. Agafela na mmiri na-asọ asọ. Pịa otu ma ọ bụrụ na unu anụla ozi a. Pịa abụọ ma ọ bụrụ na unu chọrọ enyemaka ịpụ.",
+  "lang": "igbo",
+  "voice": "igbo_female2",
+  "out": "atani-1-warning"
+ },
+ {
+  "key": "sagbama-1:warning",
+  "text": "Hello Ebiere family. Na FloodCall be dis. Abeg listen well. River water dey rise, and e fit flood Sagbama. Carry the pikin dem go first. Make the old person for house follow dem. Carry medicine, important paper and drinking water. No wait make water reach your door. From una house, go south side, e be like three kilometre. Make una reach the high ground for south side of Sagbama before six o'clock tomorrow evening. No waka or drive pass water wey dey move. Press one if you don hear dis message. Press two if you need help to comot.",
+  "lang": "mms",
+  "voice": "pcm",
+  "out": "sagbama-1-warning"
+ },
+ {
+  "key": "lokoja-2:danger",
+  "text": "Hello Musa family. This is FloodCall. Please listen carefully. The river is very high, and Lokoja is likely to flood. You need to leave today. Start with the person who cannot move alone. Two adults should go with them. Take your child and the older person at the same time. Bring medicine, papers and drinking water. Leave everything else. From your house, go north, about one kilometre. Reach the high ground west of Lokoja before dark today. Do not walk or drive through moving water. Press one if you heard this. Press two if you need help leaving.",
+  "lang": "mms",
+  "voice": "eng",
+  "out": "lokoja-2-danger"
+ }
+]

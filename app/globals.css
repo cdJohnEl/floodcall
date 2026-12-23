@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@theme {
+  --color-ink: #05262c; --color-panel: #0a343c; --color-raised: #114650; --color-line: #2b6470;
+  --color-text: #f0f6f1; --color-soft: #abc7c7; --color-river: #8be9e6; --color-water: #17606c;
+  --color-idle: #93a9ac; --color-called: #ffb72b; --color-heard: #4fd48e; --color-help: #ff7365;
+  --font-sans: "Encode Sans Variable", "Noto Sans", system-ui, sans-serif;
+  --font-voice: "Andika", "Noto Sans", sans-serif;
+}
+:root { color-scheme: dark; }
+html { background: var(--color-ink); color: var(--color-text); -webkit-text-size-adjust: 100%; }
+body { font-family: var(--font-sans); font-size: 16px; line-height: 1.5; min-height: 100dvh; display: flex; flex-direction: column; }
+h1, h2, h3 { text-wrap: balance; line-height: 1.15; font-weight: 650; }
+h1 { font-size: clamp(1.7rem, 1.2rem + 2vw, 2.6rem); font-stretch: 92%; letter-spacing: -0.01em; }
+h2 { font-size: 1.3rem; } h3 { font-size: 1.02rem; }
+a { text-underline-offset: 3px; }
+button, a, select, input { touch-action: manipulation; }
+button { cursor: pointer; } button:disabled { cursor: not-allowed; opacity: .55; }
+:focus-visible { outline: 3px solid var(--color-river); outline-offset: 2px; }
+.num { font-variant-numeric: tabular-nums; }
+.voice { font-family: var(--font-voice); line-height: 1.65; }
+
+@layer components {
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; padding: .5rem 1.05rem; border-radius: 6px; font-weight: 600; background: var(--color-raised); color: var(--color-text); border: 1px solid var(--color-line); transition: background-color .15s, transform .1s; }
+  .btn:active { transform: translateY(1px); }
+  .btn-main { background: var(--color-river); color: var(--color-ink); border-color: transparent; }
+  @media (hover: hover) { .btn:hover:not(:disabled) { background: #195a66; } .btn-main:hover:not(:disabled) { background: #b8f5f2; } }
+  .field { width: 100%; min-height: 46px; padding: .5rem .75rem; font-size: 16px; background: var(--color-ink); border: 1px solid #4d8590; border-radius: 6px; color: var(--color-text); }
+  .page { width: 100%; max-width: 74rem; margin-inline: auto; padding: 1.75rem 1rem 4rem; }
+  @media (min-width: 640px) { .page { padding-inline: 2rem; } }
+}
+.maplibregl-map { font: inherit; background: #0a3037; }
+.maplibregl-ctrl-attrib { background: rgb(5 38 44 / .82) !important; color: var(--color-soft); font-size: 11px; }
+.maplibregl-ctrl-attrib-inner { color: var(--color-soft) !important; }
+.maplibregl-ctrl-attrib a { color: var(--color-soft) !important; }
+.maplibregl-ctrl-group { background: var(--color-panel) !important; border: 1px solid var(--color-line); box-shadow: none !important; }
+.maplibregl-ctrl-group button { width: 40px !important; height: 40px !important; border-color: var(--color-line) !important; }
+.maplibregl-ctrl-icon { filter: invert(1) hue-rotate(180deg); }
+
+/* the ringing phone: the one loud moment in the app */
+@keyframes ring { 0%, 55%, 100% { transform: rotate(0); } 5%, 15%, 25%, 35%, 45% { transform: rotate(-1.6deg); } 10%, 20%, 30%, 40%, 50% { transform: rotate(1.6deg); } }
+@keyframes halo { from { transform: scale(.75); opacity: .9; } to { transform: scale(2.1); opacity: 0; } }
+.ringing { animation: ring 1.2s linear infinite; transform-origin: 50% 80%; }
+.halo { animation: halo 1.5s ease-out infinite; }
+dialog::backdrop { background: rgb(2 18 21 / .68); }
+.range { appearance: none; background: transparent; }
+.range::-webkit-slider-thumb { appearance: none; width: 44px; height: 100%; min-height: 120px; opacity: 0; cursor: ew-resize; }
+.range::-moz-range-thumb { width: 44px; height: 120px; opacity: 0; cursor: ew-resize; border: 0; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@media print {
+  @page { size: A4; margin: 13mm; }
+  html, body { background: #fff !important; color: #000 !important; color-scheme: light; } .noprint { display: none !important; }
+}

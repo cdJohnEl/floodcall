@@ -1,0 +1,27 @@
+{
+ "loko-1:warning": {
+  "src": "/audio/loko-1-warning.mp3",
+  "seconds": 46.2,
+  "voice": "Meta MMS"
+ },
+ "lokoja-1:warning": {
+  "src": "/audio/lokoja-1-warning.mp3",
+  "seconds": 38.5,
+  "voice": "Meta MMS"
+ },
+ "atani-1:warning": {
+  "src": "/audio/atani-1-warning.mp3",
+  "seconds": 32.9,
+  "voice": "YarnGPT2"
+ },
+ "sagbama-1:warning": {
+  "src": "/audio/sagbama-1-warning.mp3",
+  "seconds": 43.4,
+  "voice": "Meta MMS"
+ },
+ "lokoja-2:danger": {
+  "src": "/audio/lokoja-2-danger.mp3",
+  "seconds": 45.2,
+  "voice": "Meta MMS"
+ }
+}
